@@ -1,6 +1,7 @@
 ---
-layout: default
+layout: archive
 title: Home
+author_profile: false
 ---
 
 # Paper Notes and Research Ideas

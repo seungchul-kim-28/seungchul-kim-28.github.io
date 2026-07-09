@@ -1,18 +1,7 @@
 ---
-layout: default
+layout: collection
 title: Ideas
 permalink: /ideas/
+collection: ideas
+entries_layout: list
 ---
-
-# Ideas
-
-{% assign items = site.ideas | sort: "date" | reverse %}
-{% for item in items %}
-## [{{ item.title }}]({{ item.url | relative_url }})
-
-{% if item.status %}**Status:** {{ item.status }}{% endif %}
-{% if item.tags %}  
-**Tags:** {{ item.tags | join: ", " }}{% endif %}
-
-{{ item.excerpt }}
-{% endfor %}

@@ -2,12 +2,16 @@ title: Seungchul Kim
 description: Paper notes and research ideas
 url: "https://seungchul-kim-28.github.io"
 baseurl: ""
+remote_theme: "mmistakes/minimal-mistakes@4.28.0"
+minimal_mistakes_skin: "air"
+locale: "ko-KR"
 
 author:
   name: Seungchul Kim
 
 markdown: kramdown
 permalink: /:categories/:year/:month/:day/:title/
+search: true
 
 collections:
   papers:
@@ -22,14 +26,21 @@ defaults:
       path: ""
       type: "papers"
     values:
-      layout: "note"
+      layout: "single"
       category: "papers"
+      author_profile: false
+      toc: true
+      toc_sticky: true
   - scope:
       path: ""
       type: "ideas"
     values:
-      layout: "note"
+      layout: "single"
       category: "ideas"
+      author_profile: false
+      toc: true
+      toc_sticky: true
 
 plugins:
   - jekyll-feed
+  - jekyll-include-cache
