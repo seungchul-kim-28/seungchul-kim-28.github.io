@@ -1,0 +1,35 @@
+title: Seungchul Kim
+description: Paper notes and research ideas
+url: "https://seungchul-kim-28.github.io"
+baseurl: ""
+
+author:
+  name: Seungchul Kim
+
+markdown: kramdown
+permalink: /:categories/:year/:month/:day/:title/
+
+collections:
+  papers:
+    output: true
+    permalink: /papers/:name/
+  ideas:
+    output: true
+    permalink: /ideas/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: "papers"
+    values:
+      layout: "note"
+      category: "papers"
+  - scope:
+      path: ""
+      type: "ideas"
+    values:
+      layout: "note"
+      category: "ideas"
+
+plugins:
+  - jekyll-feed
